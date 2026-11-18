@@ -13,6 +13,10 @@ Alqahtani T. A., Kardm S. M., Alnakhli H. H., Alyazedi F. M., Kandakurti P. K., 
 [doi:10.1186/s13018-025-06054-x](https://doi.org/10.1186/s13018-025-06054-x) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC12254988).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Electronic supplementary material (`13018_2025_6054_MOESM1_ESM.xlsx`, one sheet) is transcribed in `PMC12254988-acl-physical-therapy.csv`, with the workbook's own column names. The paper does not describe the workbook; its data availability statement says "The data used for this study is publicly available on the ZENODO repository" (doi 10.5281/zenodo.14916250).
@@ -240,7 +244,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "The authors extend their appreciation to the Deanship of Research and Graduate Studies at King Khalid University for funding this work through the Large Research Project under grant number: GRP.2/22/46."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
